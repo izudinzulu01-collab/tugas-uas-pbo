@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme inline {
+  --color-brand: #d6212a;
+  --color-brand-dark: #a8151d;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+body { @apply bg-white text-neutral-900 antialiased; }
+:focus-visible { outline: 3px solid var(--color-brand); outline-offset: 2px; }
